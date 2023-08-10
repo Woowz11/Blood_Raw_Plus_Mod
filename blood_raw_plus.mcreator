@@ -3,7 +3,7 @@
     {
       "name": "BloodRawPlusCategory",
       "type": "tab",
-      "sortid": 5,
+      "sortid": 7,
       "compiles": true,
       "locked_code": false,
       "registry_name": "blood_raw_plus_category",

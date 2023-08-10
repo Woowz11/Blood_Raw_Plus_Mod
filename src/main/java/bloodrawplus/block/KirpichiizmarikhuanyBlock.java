@@ -19,7 +19,7 @@ import java.util.Collections;
 
 public class KirpichiizmarikhuanyBlock extends Block {
 	public KirpichiizmarikhuanyBlock() {
-		super(BlockBehaviour.Properties.of(Material.STONE, MaterialColor.GRASS).sound(SoundType.GRASS).strength(0.5f, 0f).speedFactor(0.8f));
+		super(BlockBehaviour.Properties.of(Material.GRASS, MaterialColor.GRASS).sound(SoundType.GRASS).strength(0.5f, 0f).speedFactor(0.8f));
 	}
 
 	@Override
