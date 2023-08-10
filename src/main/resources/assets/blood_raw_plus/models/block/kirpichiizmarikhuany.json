@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "blood_raw_plus:block/marihuanabircks",
+    "particle": "blood_raw_plus:block/marihuanabircks"
+  },
+  "render_type": "solid"
+}

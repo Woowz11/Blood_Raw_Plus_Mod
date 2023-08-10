@@ -3,15 +3,32 @@
     {
       "name": "Test",
       "type": "block",
+      "sortid": 2,
       "compiles": true,
       "locked_code": false,
       "registry_name": "test",
       "metadata": {
         "files": [
-          "src/main/java/bloodrawplus/block/TestBlock.java",
           "src/main/resources/assets/blood_raw_plus/models/item/test.json",
           "src/main/resources/assets/blood_raw_plus/models/block/test.json",
+          "src/main/java/bloodrawplus/block/TestBlock.java",
           "src/main/resources/assets/blood_raw_plus/blockstates/test.json"
+        ]
+      }
+    },
+    {
+      "name": "Kirpichiizmarikhuany",
+      "type": "block",
+      "sortid": 1,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kirpichiizmarikhuany",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_raw_plus/models/item/kirpichiizmarikhuany.json",
+          "src/main/resources/assets/blood_raw_plus/blockstates/kirpichiizmarikhuany.json",
+          "src/main/resources/assets/blood_raw_plus/models/block/kirpichiizmarikhuany.json",
+          "src/main/java/bloodrawplus/block/KirpichiizmarikhuanyBlock.java"
         ]
       }
     }
@@ -20,7 +37,8 @@
   "sound_elements": [],
   "language_map": {
     "en_us": {
-      "block.blood_raw_plus.test": "Test"
+      "block.blood_raw_plus.test": "Test",
+      "block.blood_raw_plus.kirpichiizmarikhuany": "Kirpichiizmarikhuany"
     }
   },
   "foldersRoot": {
@@ -44,5 +62,5 @@
     "modElementsPackage": "bloodrawplus",
     "lockBaseModFiles": false
   },
-  "mcreatorVersion": 202300223515
+  "mcreatorVersion": 202300224119
 }
