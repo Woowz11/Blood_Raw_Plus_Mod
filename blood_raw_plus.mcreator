@@ -30,7 +30,10 @@
   "variable_elements": [],
   "sound_elements": [],
   "language_map": {
-    "en_us": {}
+    "en_us": {
+      "item_group.blood_raw_plus.blood_raw_plus_category": "Blood Raw +",
+      "block.blood_raw_plus.kirpichiizmarikhuany": "Kirpichiizmarikhuany"
+    }
   },
   "foldersRoot": {
     "name": "~",
