@@ -4,11 +4,13 @@
   "definition": {
     "name": "Ppgsong",
     "texture": "ppgsong",
-    "description": "People playground music",
+    "description": "sex",
     "creativeTab": {
       "value": "CUSTOM:BloodRawPlusCategory"
     },
-    "specialInfo": [],
+    "specialInfo": [
+      "By Thewindowskerpka"
+    ],
     "hasGlow": false,
     "music": {
       "value": "CUSTOM:ppgsong"

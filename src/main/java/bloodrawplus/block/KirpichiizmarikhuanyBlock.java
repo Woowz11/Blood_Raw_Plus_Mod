@@ -2,6 +2,7 @@
 package bloodrawplus.block;
 
 import net.minecraft.world.level.storage.loot.LootContext;
+import net.minecraft.world.level.material.MaterialColor;
 import net.minecraft.world.level.material.Material;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -18,7 +19,7 @@ import java.util.Collections;
 
 public class KirpichiizmarikhuanyBlock extends Block {
 	public KirpichiizmarikhuanyBlock() {
-		super(BlockBehaviour.Properties.of(Material.STONE).sound(SoundType.GRASS).strength(1f, 10f));
+		super(BlockBehaviour.Properties.of(Material.STONE, MaterialColor.GRASS).sound(SoundType.GRASS).strength(0.5f, 0f).speedFactor(0.8f));
 	}
 
 	@Override

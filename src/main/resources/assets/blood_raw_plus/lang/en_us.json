@@ -1,5 +1,8 @@
 {
+  "block.blood_raw_plus.asphalt": "Asphalt",
+  "item.blood_raw_plus.ppgsong": "Ppgsong",
   "item_group.blood_raw_plus.blood_raw_plus_category": "Blood Raw +",
-  "block.blood_raw_plus.kirpichiizmarikhuany": "Kirpichiizmarikhuany",
+  "block.blood_raw_plus.kirpichiizmarikhuany": "Grass Bricks",
+  "item.blood_raw_plus.ppgsong.desc": "sex",
   "subtitles.ppgsong": "Ppg trailer music"
 }

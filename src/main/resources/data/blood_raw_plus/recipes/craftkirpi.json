@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:grass"
+    },
+    "1": {
+      "item": "minecraft:grass"
+    },
+    "2": {
+      "item": "minecraft:grass"
+    },
+    "3": {
+      "item": "minecraft:grass"
+    },
+    "4": {
+      "item": "minecraft:grass"
+    },
+    "5": {
+      "item": "minecraft:grass"
+    },
+    "6": {
+      "item": "minecraft:grass"
+    },
+    "7": {
+      "item": "minecraft:grass"
+    },
+    "8": {
+      "item": "minecraft:grass"
+    }
+  },
+  "result": {
+    "item": "blood_raw_plus:kirpichiizmarikhuany",
+    "count": 2
+  }
+}

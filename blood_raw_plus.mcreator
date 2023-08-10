@@ -3,6 +3,7 @@
     {
       "name": "BloodRawPlusCategory",
       "type": "tab",
+      "sortid": 5,
       "compiles": true,
       "locked_code": false,
       "registry_name": "blood_raw_plus_category",
@@ -68,6 +69,19 @@
           "src/main/resources/assets/blood_raw_plus/models/item/ppgsong.json"
         ]
       }
+    },
+    {
+      "name": "Craftkirpi",
+      "type": "recipe",
+      "sortid": 6,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craftkirpi",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_raw_plus/recipes/craftkirpi.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -83,8 +97,11 @@
   ],
   "language_map": {
     "en_us": {
+      "block.blood_raw_plus.asphalt": "Asphalt",
+      "item.blood_raw_plus.ppgsong": "Ppgsong",
       "item_group.blood_raw_plus.blood_raw_plus_category": "Blood Raw +",
-      "block.blood_raw_plus.kirpichiizmarikhuany": "Kirpichiizmarikhuany",
+      "block.blood_raw_plus.kirpichiizmarikhuany": "Grass Bricks",
+      "item.blood_raw_plus.ppgsong.desc": "sex",
       "subtitles.ppgsong": "Ppg trailer music"
     }
   },
