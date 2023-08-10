@@ -3,7 +3,7 @@
     {
       "name": "BloodRawPlusCategory",
       "type": "tab",
-      "sortid": 5,
+      "sortid": 7,
       "compiles": true,
       "locked_code": false,
       "registry_name": "blood_raw_plus_category",
@@ -17,12 +17,12 @@
       "sortid": 1,
       "compiles": true,
       "locked_code": false,
-      "registry_name": "kirpichiizmarikhuany",
+      "registry_name": "grass_bricks",
       "metadata": {
         "files": [
-          "src/main/resources/assets/blood_raw_plus/models/item/kirpichiizmarikhuany.json",
-          "src/main/resources/assets/blood_raw_plus/blockstates/kirpichiizmarikhuany.json",
-          "src/main/resources/assets/blood_raw_plus/models/block/kirpichiizmarikhuany.json",
+          "src/main/resources/assets/blood_raw_plus/blockstates/grass_bricks.json",
+          "src/main/resources/assets/blood_raw_plus/models/block/grass_bricks.json",
+          "src/main/resources/assets/blood_raw_plus/models/item/grass_bricks.json",
           "src/main/java/bloodrawplus/block/KirpichiizmarikhuanyBlock.java"
         ]
       }
@@ -36,9 +36,9 @@
       "registry_name": "asphalt",
       "metadata": {
         "files": [
+          "src/main/java/bloodrawplus/block/AsphaltBlock.java",
           "src/main/resources/assets/blood_raw_plus/blockstates/asphalt.json",
           "src/main/resources/assets/blood_raw_plus/models/item/asphalt.json",
-          "src/main/java/bloodrawplus/block/AsphaltBlock.java",
           "src/main/resources/assets/blood_raw_plus/models/block/asphalt.json"
         ]
       }
@@ -98,10 +98,10 @@
   "language_map": {
     "en_us": {
       "block.blood_raw_plus.asphalt": "Asphalt",
+      "block.blood_raw_plus.grass_bricks": "Kirpichiizmarikhuany",
       "item.blood_raw_plus.ppgsong": "Ppgsong",
       "item_group.blood_raw_plus.blood_raw_plus_category": "Blood Raw +",
-      "block.blood_raw_plus.kirpichiizmarikhuany": "Grass Bricks",
-      "item.blood_raw_plus.ppgsong.desc": "sex",
+      "item.blood_raw_plus.ppgsong.desc": "People playground music",
       "subtitles.ppgsong": "Ppg trailer music"
     }
   },

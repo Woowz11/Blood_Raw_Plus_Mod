@@ -17,6 +17,6 @@ import bloodrawplus.BloodRawPlusMod;
 
 public class BloodRawPlusModBlocks {
 	public static final DeferredRegister<Block> REGISTRY = DeferredRegister.create(ForgeRegistries.BLOCKS, BloodRawPlusMod.MODID);
-	public static final RegistryObject<Block> KIRPICHIIZMARIKHUANY = REGISTRY.register("kirpichiizmarikhuany", () -> new KirpichiizmarikhuanyBlock());
+	public static final RegistryObject<Block> GRASS_BRICKS = REGISTRY.register("grass_bricks", () -> new KirpichiizmarikhuanyBlock());
 	public static final RegistryObject<Block> ASPHALT = REGISTRY.register("asphalt", () -> new AsphaltBlock());
 }

@@ -19,7 +19,7 @@ public class BloodRawPlusModTabs {
 	public static void buildTabContentsModded(CreativeModeTabEvent.Register event) {
 		event.registerCreativeModeTab(new ResourceLocation("blood_raw_plus", "blood_raw_plus_category"),
 				builder -> builder.title(Component.translatable("item_group.blood_raw_plus.blood_raw_plus_category")).icon(() -> new ItemStack(Blocks.CARVED_PUMPKIN)).displayItems((parameters, tabData) -> {
-					tabData.accept(BloodRawPlusModBlocks.KIRPICHIIZMARIKHUANY.get().asItem());
+					tabData.accept(BloodRawPlusModBlocks.GRASS_BRICKS.get().asItem());
 					tabData.accept(BloodRawPlusModBlocks.ASPHALT.get().asItem());
 					tabData.accept(BloodRawPlusModItems.PPGSONG.get());
 				}).withSearchBar());
