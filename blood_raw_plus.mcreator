@@ -82,6 +82,30 @@
           "src/main/resources/data/blood_raw_plus/recipes/craftkirpi.json"
         ]
       }
+    },
+    {
+      "name": "Pawnbroker",
+      "type": "villagerprofession",
+      "sortid": 8,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pawnbroker",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_raw_plus/textures/entity/villager/profession/pawnbroker.png.mcmeta"
+        ]
+      }
+    },
+    {
+      "name": "Pawnbrokertrade1",
+      "type": "villagertrade",
+      "sortid": 9,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pawnbrokertrade_1",
+      "metadata": {
+        "files": []
+      }
     }
   ],
   "variable_elements": [],
@@ -101,6 +125,7 @@
       "block.blood_raw_plus.grass_bricks": "Kirpichiizmarikhuany",
       "item.blood_raw_plus.ppgsong": "Ppgsong",
       "item_group.blood_raw_plus.blood_raw_plus_category": "Blood Raw +",
+      "entity.minecraft.villager.blood_raw_plus.pawnbroker": "Pawnbroker",
       "item.blood_raw_plus.ppgsong.desc": "People playground music",
       "subtitles.ppgsong": "Ppg trailer music"
     }

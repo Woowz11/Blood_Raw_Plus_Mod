@@ -3,6 +3,7 @@
   "block.blood_raw_plus.grass_bricks": "Kirpichiizmarikhuany",
   "item.blood_raw_plus.ppgsong": "Ppgsong",
   "item_group.blood_raw_plus.blood_raw_plus_category": "Blood Raw +",
+  "entity.minecraft.villager.blood_raw_plus.pawnbroker": "Pawnbroker",
   "item.blood_raw_plus.ppgsong.desc": "People playground music",
   "subtitles.ppgsong": "Ppg trailer music"
 }

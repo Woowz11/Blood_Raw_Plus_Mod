@@ -1,0 +1,16 @@
+{
+  "_fv": 43,
+  "_type": "villagerprofession",
+  "definition": {
+    "displayName": "Pawnbroker",
+    "pointOfInterest": {
+      "value": "CUSTOM:Kirpichiizmarikhuany"
+    },
+    "actionSound": {
+      "value": "CUSTOM:ppgsong"
+    },
+    "hat": "Partial",
+    "professionTextureFile": "ppgsong.png",
+    "zombifiedProfessionTextureFile": "png-transparent-tree-shrub-transparency-and-translucency-bushes-leaf-branch-plant.png"
+  }
+}

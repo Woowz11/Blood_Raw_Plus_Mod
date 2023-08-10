@@ -38,6 +38,7 @@ import java.util.Collection;
 import java.util.ArrayList;
 import java.util.AbstractMap;
 
+import bloodrawplus.init.BloodRawPlusModVillagerProfessions;
 import bloodrawplus.init.BloodRawPlusModSounds;
 import bloodrawplus.init.BloodRawPlusModItems;
 import bloodrawplus.init.BloodRawPlusModBlocks;
@@ -54,6 +55,7 @@ public class BloodRawPlusMod {
 		BloodRawPlusModBlocks.REGISTRY.register(bus);
 		BloodRawPlusModItems.REGISTRY.register(bus);
 
+		BloodRawPlusModVillagerProfessions.PROFESSIONS.register(bus);
 	}
 
 	private static final String PROTOCOL_VERSION = "1";
