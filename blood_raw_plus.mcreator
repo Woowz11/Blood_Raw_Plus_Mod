@@ -3,7 +3,6 @@
     {
       "name": "BloodRawPlusCategory",
       "type": "tab",
-      "sortid": 3,
       "compiles": true,
       "locked_code": false,
       "registry_name": "blood_raw_plus_category",
@@ -55,15 +54,38 @@
           "src/main/resources/data/blood_raw_plus/recipes/craft_asphalt.json"
         ]
       }
+    },
+    {
+      "name": "Ppgsong",
+      "type": "musicdisc",
+      "sortid": 3,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ppgsong",
+      "metadata": {
+        "files": [
+          "src/main/java/bloodrawplus/item/PpgsongItem.java",
+          "src/main/resources/assets/blood_raw_plus/models/item/ppgsong.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
-  "sound_elements": [],
+  "sound_elements": [
+    {
+      "name": "ppgsong",
+      "files": [
+        "y2mate.is-people-playground-full-trailer-music-i1nhr2pjpjm-128k-1660239505319"
+      ],
+      "category": "music",
+      "subtitle": "Ppg trailer music"
+    }
+  ],
   "language_map": {
     "en_us": {
-      "block.blood_raw_plus.asphalt": "Asphalt",
       "item_group.blood_raw_plus.blood_raw_plus_category": "Blood Raw +",
-      "block.blood_raw_plus.kirpichiizmarikhuany": "Kirpichiizmarikhuany"
+      "block.blood_raw_plus.kirpichiizmarikhuany": "Kirpichiizmarikhuany",
+      "subtitles.ppgsong": "Ppg trailer music"
     }
   },
   "foldersRoot": {
@@ -87,5 +109,5 @@
     "modElementsPackage": "bloodrawplus",
     "lockBaseModFiles": false
   },
-  "mcreatorVersion": 202300224119
+  "mcreatorVersion": 202300223515
 }

@@ -38,6 +38,7 @@ import java.util.Collection;
 import java.util.ArrayList;
 import java.util.AbstractMap;
 
+import bloodrawplus.init.BloodRawPlusModSounds;
 import bloodrawplus.init.BloodRawPlusModItems;
 import bloodrawplus.init.BloodRawPlusModBlocks;
 
@@ -49,7 +50,7 @@ public class BloodRawPlusMod {
 	public BloodRawPlusMod() {
 		MinecraftForge.EVENT_BUS.register(this);
 		IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
-
+		BloodRawPlusModSounds.REGISTRY.register(bus);
 		BloodRawPlusModBlocks.REGISTRY.register(bus);
 		BloodRawPlusModItems.REGISTRY.register(bus);
 
