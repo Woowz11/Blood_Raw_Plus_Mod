@@ -9,14 +9,28 @@
       "metadata": {
         "files": []
       }
+    },
+    {
+      "name": "Kirpichiizmarikhuany",
+      "type": "block",
+      "sortid": 1,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kirpichiizmarikhuany",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_raw_plus/models/item/kirpichiizmarikhuany.json",
+          "src/main/resources/assets/blood_raw_plus/blockstates/kirpichiizmarikhuany.json",
+          "src/main/resources/assets/blood_raw_plus/models/block/kirpichiizmarikhuany.json",
+          "src/main/java/bloodrawplus/block/KirpichiizmarikhuanyBlock.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
   "language_map": {
-    "en_us": {
-      "item_group.blood_raw_plus.blood_raw_plus_category": "Blood Raw +"
-    }
+    "en_us": {}
   },
   "foldersRoot": {
     "name": "~",
@@ -39,5 +53,5 @@
     "modElementsPackage": "bloodrawplus",
     "lockBaseModFiles": false
   },
-  "mcreatorVersion": 202300224119
+  "mcreatorVersion": 202300223515
 }

@@ -38,6 +38,9 @@ import java.util.Collection;
 import java.util.ArrayList;
 import java.util.AbstractMap;
 
+import bloodrawplus.init.BloodRawPlusModItems;
+import bloodrawplus.init.BloodRawPlusModBlocks;
+
 @Mod("blood_raw_plus")
 public class BloodRawPlusMod {
 	public static final Logger LOGGER = LogManager.getLogger(BloodRawPlusMod.class);
@@ -46,6 +49,9 @@ public class BloodRawPlusMod {
 	public BloodRawPlusMod() {
 		MinecraftForge.EVENT_BUS.register(this);
 		IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
+
+		BloodRawPlusModBlocks.REGISTRY.register(bus);
+		BloodRawPlusModItems.REGISTRY.register(bus);
 
 	}
 
