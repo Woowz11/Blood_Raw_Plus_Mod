@@ -10,7 +10,6 @@ import net.minecraftforge.registries.DeferredRegister;
 
 import net.minecraft.world.level.block.Block;
 
-import bloodrawplus.block.TestBlock;
 import bloodrawplus.block.KirpichiizmarikhuanyBlock;
 
 import bloodrawplus.BloodRawPlusMod;
