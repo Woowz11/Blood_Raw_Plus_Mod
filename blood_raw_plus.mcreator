@@ -26,14 +26,40 @@
           "src/main/java/bloodrawplus/block/KirpichiizmarikhuanyBlock.java"
         ]
       }
+    },
+    {
+      "name": "Ppgsong",
+      "type": "musicdisc",
+      "sortid": 3,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ppgsong",
+      "metadata": {
+        "files": [
+          "src/main/java/bloodrawplus/item/PpgsongItem.java",
+          "src/main/resources/assets/blood_raw_plus/models/item/ppgsong.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
-  "sound_elements": [],
+  "sound_elements": [
+    {
+      "name": "ppgsong",
+      "files": [
+        "y2mate.is-people-playground-full-trailer-music-i1nhr2pjpjm-128k-1660239505319"
+      ],
+      "category": "music",
+      "subtitle": "Ppg trailer music"
+    }
+  ],
   "language_map": {
     "en_us": {
+      "item.blood_raw_plus.ppgsong": "Ppgsong",
       "item_group.blood_raw_plus.blood_raw_plus_category": "Blood Raw +",
-      "block.blood_raw_plus.kirpichiizmarikhuany": "Kirpichiizmarikhuany"
+      "block.blood_raw_plus.kirpichiizmarikhuany": "Kirpichiizmarikhuany",
+      "item.blood_raw_plus.ppgsong.desc": "People playground music",
+      "subtitles.ppgsong": "Ppg trailer music"
     }
   },
   "foldersRoot": {

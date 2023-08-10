@@ -1,0 +1,19 @@
+{
+  "_fv": 43,
+  "_type": "musicdisc",
+  "definition": {
+    "name": "Ppgsong",
+    "texture": "ppgsong",
+    "description": "People playground music",
+    "creativeTab": {
+      "value": "CUSTOM:BloodRawPlusCategory"
+    },
+    "specialInfo": [],
+    "hasGlow": false,
+    "music": {
+      "value": "CUSTOM:ppgsong"
+    },
+    "lengthInTicks": 100,
+    "analogOutput": 0
+  }
+}
