@@ -1,18 +1,13 @@
 {
   "mod_elements": [
     {
-      "name": "Test",
-      "type": "block",
+      "name": "BloodRawPlusCategory",
+      "type": "tab",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "test",
+      "registry_name": "blood_raw_plus_category",
       "metadata": {
-        "files": [
-          "src/main/java/bloodrawplus/block/TestBlock.java",
-          "src/main/resources/assets/blood_raw_plus/models/item/test.json",
-          "src/main/resources/assets/blood_raw_plus/models/block/test.json",
-          "src/main/resources/assets/blood_raw_plus/blockstates/test.json"
-        ]
+        "files": []
       }
     }
   ],
@@ -20,7 +15,7 @@
   "sound_elements": [],
   "language_map": {
     "en_us": {
-      "block.blood_raw_plus.test": "Test"
+      "item_group.blood_raw_plus.blood_raw_plus_category": "Blood Raw +"
     }
   },
   "foldersRoot": {
@@ -44,5 +39,5 @@
     "modElementsPackage": "bloodrawplus",
     "lockBaseModFiles": false
   },
-  "mcreatorVersion": 202300223515
+  "mcreatorVersion": 202300224119
 }

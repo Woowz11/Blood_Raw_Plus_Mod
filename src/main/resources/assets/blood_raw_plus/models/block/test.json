@@ -1,8 +1,0 @@
-{
-  "parent": "block/cube_all",
-  "textures": {
-    "all": "blood_raw_plus:block/10056771.889999975_image",
-    "particle": "blood_raw_plus:block/10056771.889999975_image"
-  },
-  "render_type": "solid"
-}
