@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "blood_raw_plus:block/aspalt",
+    "particle": "blood_raw_plus:block/aspalt"
+  },
+  "render_type": "solid"
+}
