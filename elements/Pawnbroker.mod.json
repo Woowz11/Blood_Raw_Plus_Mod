@@ -7,10 +7,10 @@
       "value": "CUSTOM:Kirpichiizmarikhuany"
     },
     "actionSound": {
-      "value": "CUSTOM:ppgsong"
+      "value": "ambient.cave"
     },
     "hat": "Partial",
-    "professionTextureFile": "ppgsong.png",
-    "zombifiedProfessionTextureFile": "png-transparent-tree-shrub-transparency-and-translucency-bushes-leaf-branch-plant.png"
+    "professionTextureFile": "pawnbreakerd.png",
+    "zombifiedProfessionTextureFile": "pawnbreakerd.png"
   }
 }

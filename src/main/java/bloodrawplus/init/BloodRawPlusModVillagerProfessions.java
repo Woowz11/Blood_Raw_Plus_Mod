@@ -33,7 +33,7 @@ import bloodrawplus.BloodRawPlusMod;
 public class BloodRawPlusModVillagerProfessions {
 	private static final Map<String, ProfessionPoiType> POI_TYPES = new HashMap<>();
 	public static final DeferredRegister<VillagerProfession> PROFESSIONS = DeferredRegister.create(ForgeRegistries.VILLAGER_PROFESSIONS, BloodRawPlusMod.MODID);
-	public static final RegistryObject<VillagerProfession> PAWNBROKER = registerProfession("pawnbroker", () -> BloodRawPlusModBlocks.GRASS_BRICKS.get(), () -> ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("blood_raw_plus:ppgsong")));
+	public static final RegistryObject<VillagerProfession> PAWNBROKER = registerProfession("pawnbroker", () -> BloodRawPlusModBlocks.GRASS_BRICKS.get(), () -> ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("ambient.cave")));
 
 	private static RegistryObject<VillagerProfession> registerProfession(String name, Supplier<Block> block, Supplier<SoundEvent> soundEvent) {
 		POI_TYPES.put(name, new ProfessionPoiType(block, null));

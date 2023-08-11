@@ -18,7 +18,7 @@ public class BloodRawPlusModTrades {
 	@SubscribeEvent
 	public static void registerTrades(VillagerTradesEvent event) {
 		if (event.getType() == BloodRawPlusModVillagerProfessions.PAWNBROKER.get()) {
-			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.GOLD_INGOT, 60), new ItemStack(Items.GOLDEN_CHESTPLATE), new ItemStack(Blocks.OAK_SAPLING), 10, 5, 0.05f));
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.GOLD_INGOT, 60), new ItemStack(Items.GOLDEN_CHESTPLATE), new ItemStack(Blocks.OAK_SAPLING), 10000, 5, 0f));
 		}
 	}
 }

@@ -120,6 +120,15 @@
     }
   ],
   "language_map": {
+    "ru_ru": {
+      "block.blood_raw_plus.asphalt": "Асфальт",
+      "block.blood_raw_plus.grass_bricks": "Кирпичи из травы",
+      "item.blood_raw_plus.ppgsong": "Музыка из People playground ",
+      "item_group.blood_raw_plus.blood_raw_plus_category": "Blood Raw +",
+      "entity.minecraft.villager.blood_raw_plus.pawnbroker": "Ломбардист",
+      "item.blood_raw_plus.ppgsong.desc": "Музыка из People playground ",
+      "subtitles.ppgsong": "Музыка из People playground "
+    },
     "en_us": {
       "block.blood_raw_plus.asphalt": "Asphalt",
       "block.blood_raw_plus.grass_bricks": "Kirpichiizmarikhuany",
@@ -151,5 +160,5 @@
     "modElementsPackage": "bloodrawplus",
     "lockBaseModFiles": false
   },
-  "mcreatorVersion": 202300223515
+  "mcreatorVersion": 202300224119
 }

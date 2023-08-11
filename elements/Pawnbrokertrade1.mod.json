@@ -22,9 +22,9 @@
             },
             "countOffer": 1,
             "level": 1,
-            "maxTrades": 10,
+            "maxTrades": 10000,
             "xp": 5,
-            "priceMultiplier": 0.05
+            "priceMultiplier": 0.0
           }
         ]
       }
